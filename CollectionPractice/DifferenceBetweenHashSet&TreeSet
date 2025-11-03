@@ -1,0 +1,23 @@
+Underlying Data Structure:-
+HashSet → Uses a HashMap internally.
+TreeSet → Uses a TreeMap (specifically a Red-Black Tree) internally.
+
+Ordering:-
+HashSet → Does not maintain any order of elements (insertion order is not guaranteed).
+TreeSet → Maintains elements in sorted (ascending) order automatically.
+
+Performance
+HashSet → Faster operations (add, remove, search) with O(1) average time complexity.
+TreeSet → Slower operations with O(log n) time complexity due to sorting.
+
+Null Elements
+HashSet → Allows one null element.
+TreeSet → Does not allow null, because comparison with null causes NullPointerException.
+
+Comparison / Sorting
+HashSet → Doesn’t use comparison (hashing only).
+TreeSet → Uses natural ordering or a custom Comparator for sorting elements.
+
+Use Case
+Use HashSet → When you just need to store unique elements and don’t care about order.
+Use TreeSet → When you need unique elements in sorted order.

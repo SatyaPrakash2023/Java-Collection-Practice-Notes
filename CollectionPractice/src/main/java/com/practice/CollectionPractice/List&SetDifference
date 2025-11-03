@@ -1,0 +1,11 @@
+List and Set Difference
+
+List:-
+Allows duplicates
+Maintains order
+Access by index
+
+Set:-
+Does not allow duplicates
+Does not guarantee order
+No index-based access

@@ -1,0 +1,40 @@
+---------------------------------------------------------------
+| Feature      | HashSet                    | LinkedHashSet                 |
+---------------------------------------------------------------
+| Order        | No guaranteed order        | Insertion order preserved     |
+---------------------------------------------------------------
+| Duplicates   | Not allowed                | Not allowed                   |
+---------------------------------------------------------------
+| Performance  | Faster                     | Slightly slower (due to order tracking) |
+---------------------------------------------------------------
+
+
+
+
+
+
+Here’s a detailed tabular comparison between HashSet and LinkedHashSet in a text-friendly format that keeps alignment when pasted into a .txt file 👇
+
+--------------------------------------------------------------------------------------------------------------------------------
+| Feature                     | HashSet                                         | LinkedHashSet                                 |
+--------------------------------------------------------------------------------------------------------------------------------
+| Underlying Data Structure    | Uses a HashMap internally                       | Uses a LinkedHashMap internally               |
+--------------------------------------------------------------------------------------------------------------------------------
+| Order                        | No guaranteed order of elements                 | Maintains insertion order                     |
+--------------------------------------------------------------------------------------------------------------------------------
+| Performance (add/search)     | Faster (O(1) average time)                      | Slightly slower (O(1) average) due to order tracking |
+--------------------------------------------------------------------------------------------------------------------------------
+| Duplicates                   | Not allowed                                    | Not allowed                                  |
+--------------------------------------------------------------------------------------------------------------------------------
+| Null Elements                | Allows one null element                        | Allows one null element                      |
+--------------------------------------------------------------------------------------------------------------------------------
+| Memory Usage                 | Less memory as it doesn’t track order           | Slightly higher memory (stores links for order) |
+--------------------------------------------------------------------------------------------------------------------------------
+| Iteration                    | Random order iteration                         | Predictable iteration (in insertion order)   |
+--------------------------------------------------------------------------------------------------------------------------------
+| Use Case                     | When you don’t care about order                | When you need elements in insertion order    |
+--------------------------------------------------------------------------------------------------------------------------------
+| Example Output               | [Banana, Cherry, Apple]                        | [Banana, Apple, Cherry] (same as inserted)   |
+--------------------------------------------------------------------------------------------------------------------------------
+
+

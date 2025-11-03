@@ -1,0 +1,16 @@
+Feature                        	Map	                                 Set
+---------------------------------------------------------------------------------------------
+Definition                     	Stores key–value pairs                	Stores unique elements (no duplicates)
+Duplicates                     	Keys must be unique; values can repeat	No duplicate elements allowed
+Null Values                    	Can have one null key and multiple null values (in HashMap)	Can have one null element (in HashSet)
+Storage Format                 	Data stored as key-value pairs         	Data stored as single elements
+Accessing Elements             	Accessed using keys                   	Accessed using iterator or loop
+Common Implementations          	HashMap, LinkedHashMap, TreeMap       	HashSet, LinkedHashSet, TreeSet
+Order (Hash-based)             	HashMap – No order guaranteed         	HashSet – No order guaranteed
+Order (Linked-based)            	LinkedHashMap – Maintains insertion order	LinkedHashSet – Maintains insertion order
+Order (Tree-based)             	TreeMap – Sorted by keys              	TreeSet – Sorted by elements
+Performance (Hash-based)       	Fast (O(1)) for insert/search/delete  	Fast (O(1)) for insert/search/delete
+Usage                          	Used when key–value mapping is needed 	Used when only unique elements are needed
+Example                        	Map<Integer, String> map = new HashMap<>();	Set<Integer> set = new HashSet<>();
+
+

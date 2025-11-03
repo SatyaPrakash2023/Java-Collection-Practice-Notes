@@ -1,0 +1,16 @@
+Feature                        	Map	                                 Set	                                 List
+-------------------------------------------------------------------------------------------------------------------------------
+Definition                     	Stores key–value pairs                	Stores unique elements (no duplicates)	Stores ordered elements (can have duplicates)
+Duplicates                     	Keys must be unique; values can repeat	No duplicates allowed	                Duplicates allowed
+Order                          	Depends on implementation             	HashSet – Unordered                   	Maintains insertion order
+                               	(HashMap: unordered, LinkedHashMap: insertion, TreeMap: sorted)	LinkedHashSet – Insertion order       	ArrayList/LinkedList – Insertion order
+                               	                                       	TreeSet – Sorted order	               
+Null Values                    	One null key & multiple null values allowed (in HashMap)	One null element allowed (in HashSet)	Multiple null elements allowed
+Storage Format                 	Key–Value pairs                       	Single elements                       	Single elements
+Accessing Elements             	By key                                	Using iterator                        	By index (get, set)
+Common Implementations          	HashMap, LinkedHashMap, TreeMap       	HashSet, LinkedHashSet, TreeSet       	ArrayList, LinkedList, Vector
+Performance (Hash-based)       	Fast for key lookup (O(1))            	Fast for element lookup (O(1))        	Slower for search (O(n))
+Ordering Based Implementations	LinkedHashMap – Maintains insertion order	LinkedHashSet – Maintains insertion order	ArrayList/LinkedList – Maintains insertion order
+Sorted Implementations          	TreeMap – Sorted by keys              	TreeSet – Sorted by elements          	No built-in sorted version (Collections.sort() can be used)
+Usage                          	Used when mapping keys to values      	Used when unique elements needed       	Used when ordered collection with duplicates needed
+Example                        	Map<Integer, String> map = new HashMap<>();	Set<Integer> set = new HashSet<>();	List<Integer> list = new ArrayList<>();

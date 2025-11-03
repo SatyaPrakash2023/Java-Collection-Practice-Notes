@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;CollectionPractice/DifferenceBetweenCollection.txt&apos; to &apos;DifferenceBetweenArrayList&amp;LinkedListCollection.txt&apos;" description="Rename resource &apos;DifferenceBetweenCollection.txt&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="DifferenceBetweenCollection.txt" name="DifferenceBetweenArrayList&amp;LinkedListCollection.txt" stamp="1760636161284" updateReferences="true"/>
+</session>

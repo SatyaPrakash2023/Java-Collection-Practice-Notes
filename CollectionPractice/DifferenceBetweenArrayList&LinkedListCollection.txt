@@ -1,0 +1,79 @@
+ArrayList vs. LinkedList
+The LinkedList class is a collection which can contain many objects of the same type, just like the ArrayList.
+
+The LinkedList class has the same methods as ArrayList because both follow the List interface. This means you can add, change, remove, or clear elements in a LinkedList just like you would with an ArrayList.
+
+However, while the ArrayList class and the LinkedList class can be used in the same way, they are built very differently.
+
+
+
+How the ArrayList works
+The ArrayList class has a regular array inside it. When an element is added, it is placed into the array. 
+If the array is not big enough, a new, larger array is created to replace the old one and the old one is removed.
+
+How the LinkedList works
+The LinkedList stores its elements in "containers." The list has a link to the first container and each container 
+has a link to the next container in the list. To add an element to the list, the element is placed into a new container 
+and that container is linked to one of the other containers in the list.
+
+
+When To Use
+Use an ArrayList for storing and accessing data, and LinkedList to manipulate data.
+
+
+
+
+Here’s a clear and simple comparison between ArrayList and LinkedList in Java 👇
+
+Feature	ArrayList	LinkedList
+Here’s the difference between ArrayList and LinkedList in Java, explained in separate short paragraphs for each feature — clear and easy to remember 👇
+
+🧩 1. Data Structure
+
+ArrayList uses a dynamic array to store elements internally.
+LinkedList, on the other hand, uses a doubly linked list, where each element is a node containing data and pointers to the previous and next nodes.
+
+💾 2. Storage
+
+In an ArrayList, elements are stored in contiguous memory locations, making access faster.
+In a LinkedList, elements are stored as separate nodes scattered in memory, each holding a reference to the next and previous nodes.
+
+⚡ 3. Access Time (get/set)
+
+Accessing elements in an ArrayList is faster (O(1)) because it allows direct index-based access.
+In a LinkedList, access is slower (O(n)) since it must traverse the list from the beginning or end to reach the required node.
+
+🔁 4. Insertion and Deletion (Middle)
+
+In an ArrayList, inserting or deleting elements in the middle is slow (O(n)) because elements must be shifted.
+In a LinkedList, these operations are faster (O(1)) if the position is known — only node links are updated.
+
+🔝 5. Insertion and Deletion (Beginning or End)
+
+For ArrayList, inserting at the end is fast (amortized O(1)), but inserting or deleting at the beginning is slow (O(n)) because all elements shift positions.
+For LinkedList, both beginning and end insertions/deletions are fast (O(1)), as only node references change.
+
+🧠 6. Memory Usage
+
+ArrayList uses less memory, as it only stores the data itself.
+LinkedList requires more memory, since every node stores additional references to the next and previous elements.
+
+🧰 7. When to Use
+
+Use ArrayList when your program requires frequent access and rare insertions or deletions.
+Use LinkedList when your program needs frequent insertions or deletions, especially at the start or middle of the list.
+
+🔄 8. Iteration Speed
+
+ArrayList provides faster iteration because its elements are stored sequentially in memory (cache-friendly).
+LinkedList offers slower iteration since elements are spread across memory and linked by pointers.
+
+🧩 9. Interfaces Implemented
+
+ArrayList implements the List and RandomAccess interfaces, supporting quick index-based access.
+LinkedList implements List and Deque, allowing it to be used as both a Queue and a Stack.
+
+✅ 10. In Short
+
+Use ArrayList → when you need fast access and few insertions/deletions.
+Use LinkedList → when you need fast insertions/deletions, especially at the start or middle.
